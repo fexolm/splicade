@@ -1,0 +1,15 @@
+[package]
+name = "splicade-duckdb"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[features]
+integration-tests = []
+
+[[test]]
+name = "sql"
+required-features = ["integration-tests"]
